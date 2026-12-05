@@ -1,39 +1,39 @@
 {
  "fallos": {
-  "lm-iberpellet-saco": 15,
-  "lm-naturpellet-saco": 15,
-  "lm-bioforestal-saco": 15,
-  "lm-europellet-saco": 15,
-  "lm-kingfoc-saco": 15,
-  "lm-naturpellet-palet70": 15,
-  "bd-huellaverde-saco": 14,
-  "bd-gme-saco": 14,
-  "bd-arapellet-saco": 0,
-  "bd-fireplus-saco": 1,
-  "bd-coterram-saco": 0,
-  "bauhaus-ecoloma-saco": 15,
-  "obramat-2p-saco": 15,
-  "obramat-asturias-saco": 15,
+  "lm-iberpellet-saco": 16,
+  "lm-naturpellet-saco": 16,
+  "lm-bioforestal-saco": 16,
+  "lm-europellet-saco": 16,
+  "lm-kingfoc-saco": 16,
+  "lm-naturpellet-palet70": 16,
+  "bd-huellaverde-saco": 15,
+  "bd-gme-saco": 15,
+  "bd-arapellet-saco": 1,
+  "bd-fireplus-saco": 2,
+  "bd-coterram-saco": 1,
+  "bauhaus-ecoloma-saco": 16,
+  "obramat-2p-saco": 16,
+  "obramat-asturias-saco": 0,
   "bricoking-saco": 0,
   "alcampo-huellaverde-saco": 0,
   "alcampo-kokido-saco": 0,
-  "eci-eider-saco": 15,
-  "carrefour-palet77": 1,
+  "eci-eider-saco": 16,
+  "carrefour-palet77": 2,
   "amazon-burpellet-saco": 0,
   "tiendabiomasa-saco": 0,
   "mansele-palet77": 0,
   "chimeneando-palet70": 0,
-  "manacalor-pelletspor-saco": 1,
-  "manacalor-palet65": 1,
+  "manacalor-pelletspor-saco": 0,
+  "manacalor-palet65": 0,
   "mipelletymas-burpellet72": 0,
   "caexven-saco": 0,
   "autosolar-saco": 0,
   "autosolar-palet77": 0,
-  "agrotiendas-asturias72": 11,
+  "agrotiendas-asturias72": 12,
   "ecomind-palet70": 0,
   "estufaire-granel": 0,
   "carbonverde-saco": 0,
-  "naturbero-bigbag": 15,
+  "naturbero-bigbag": 16,
   "bioforestal-palet70": 0,
   "vagalume-granel": 0
  },
@@ -95,7 +95,11 @@
   "vm:palet:-:464.08": "2026-12-02T02:18:19",
   "vp:alcampo-kokido-saco:+:6.65": "2026-12-04T06:42:48",
   "vm:saco:+:498.37": "2026-12-04T06:42:48",
-  "vm:palet:+:495.19": "2026-12-04T06:42:48"
+  "vm:palet:+:495.19": "2026-12-04T06:42:48",
+  "vm:saco:-:481.26": "2026-12-05T15:35:02",
+  "vm:palet:-:479.84": "2026-12-05T15:35:02",
+  "fs:bd-fireplus-saco:2026-12-05": "2026-12-05T15:35:02",
+  "fs:carrefour-palet77:2026-12-05": "2026-12-05T15:35:02"
  },
  "historial_alertas": [
   {
@@ -699,7 +703,35 @@
    "regla": "precio_objetivo",
    "titulo": "Precio objetivo: Chimeneando · Palet 70 sacos ENplus A1 a 350.48 €/t",
    "detalle": "https://www.chimeneando.com/biomasa/329-pellets-calidad-a1-palets-con-sacos-pellet-15kg.html"
+  },
+  {
+   "fecha": "2026-12-05T15:35:02",
+   "nivel": "importante",
+   "regla": "variacion_media",
+   "titulo": "Media del mercado (saco 15 kg) baja 3.4 %",
+   "detalle": "498.37 → 481.26 €/t con IVA (9 puntos)"
+  },
+  {
+   "fecha": "2026-12-05T15:35:02",
+   "nivel": "importante",
+   "regla": "variacion_media",
+   "titulo": "Media del mercado (palet) baja 3.1 %",
+   "detalle": "495.19 → 479.84 €/t con IVA (5 puntos)"
+  },
+  {
+   "fecha": "2026-12-05T15:35:02",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Brico Depôt · Saco A1+ Fireplus 15 kg» falla 2 veces seguidas",
+   "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2026-12-05T15:35:02",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Carrefour · Palet 77 sacos Carrefour» falla 2 veces seguidas",
+   "detalle": "Último error: no se encontró ningún precio en la página. Revisa la URL o configura un selector."
   }
  ],
- "ultima_ronda": "2026-12-04T06:42:48"
+ "ultima_ronda": "2026-12-05T15:35:02"
 }
