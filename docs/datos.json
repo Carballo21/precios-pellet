@@ -1,7 +1,7 @@
 {
  "titulo": "Monitor de precios del pellet · España",
- "ultima_ronda": "2026-12-09T20:52:42",
- "num_rondas": 17,
+ "ultima_ronda": "2026-12-11T23:24:01",
+ "num_rondas": 18,
  "ipb_vigente": {
   "trimestre": "3T2026",
   "inicio": "2026-07-01",
@@ -23,11 +23,11 @@
  },
  "kpis": {
   "saco": {
-   "valor": 455.03,
-   "n": 11,
+   "valor": 469.33,
+   "n": 7,
    "ref": 394.67,
-   "dev_pct": 15.3,
-   "var_pct": -5.5
+   "dev_pct": 18.9,
+   "var_pct": 3.1
   },
   "palet": {
    "valor": 479.84,
@@ -50,9 +50,9 @@
    "prevision": false,
    "fuente": "https://avebiom.org/wp-content/uploads/2026/10/EXW_pellet_OCT_2026_AVEBIOM.pdf"
   },
-  "destino_sin_iva": 373.5,
-  "margen": 121.93,
-  "leidos": 19,
+  "destino_sin_iva": 379.07,
+  "margen": 127.5,
+  "leidos": 15,
   "total": 36
  },
  "mercado": {
@@ -158,6 +158,12 @@
     "y": 455.03,
     "n": 11,
     "ronda": "2026-12-09T20:52:42"
+   },
+   {
+    "x": "2026-12-11",
+    "y": 469.33,
+    "n": 7,
+    "ronda": "2026-12-11T23:24:01"
    }
   ],
   "palet": [
@@ -262,6 +268,12 @@
     "y": 479.84,
     "n": 5,
     "ronda": "2026-12-09T20:52:42"
+   },
+   {
+    "x": "2026-12-11",
+    "y": 479.84,
+    "n": 5,
+    "ronda": "2026-12-11T23:24:01"
    }
   ],
   "granel": [
@@ -354,6 +366,12 @@
     "y": 278.3,
     "n": 1,
     "ronda": "2026-12-09T20:52:42"
+   },
+   {
+    "x": "2026-12-11",
+    "y": 278.3,
+    "n": 1,
+    "ronda": "2026-12-11T23:24:01"
    }
   ],
   "origen": [
@@ -458,6 +476,12 @@
     "y": 383.31,
     "n": 2,
     "ronda": "2026-12-09T20:52:42"
+   },
+   {
+    "x": "2026-12-11",
+    "y": 383.31,
+    "n": 2,
+    "ronda": "2026-12-11T23:24:01"
    }
   ]
  },
@@ -839,20 +863,20 @@
    "certificacion": "ENplus A1",
    "transporte": "recogida",
    "url": "https://www.bricodepot.es/saco-pellet-a1-huella-verde-15-kg-8437024709008",
-   "estado": "ok",
-   "error": "",
-   "disponible": "si",
+   "estado": "error",
+   "error": "HTTP 403",
+   "disponible": "",
    "sospechoso": "no",
-   "metodo": "json-ld+navegador",
-   "iva_incluido": "si",
-   "precio": 5.95,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 15.0,
-   "eur_t": 396.67,
-   "eur_t_sin": 327.82,
-   "eur_saco": 5.95,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
    "var_pct": null,
    "ref": 394.67,
-   "dev_pct": 0.5
+   "dev_pct": null
   },
   {
    "fuente_id": "bd-gme-saco",
@@ -865,20 +889,20 @@
    "certificacion": "ENplus A1",
    "transporte": "recogida",
    "url": "https://www.bricodepot.es/saco-de-pellet-15kg-gme-8437026615017",
-   "estado": "ok",
-   "error": "",
-   "disponible": "si",
+   "estado": "error",
+   "error": "HTTP 403",
+   "disponible": "",
    "sospechoso": "no",
-   "metodo": "json-ld+navegador",
-   "iva_incluido": "si",
-   "precio": 5.95,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 15.0,
-   "eur_t": 396.67,
-   "eur_t_sin": 327.82,
-   "eur_saco": 5.95,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
    "var_pct": null,
    "ref": 394.67,
-   "dev_pct": 0.5
+   "dev_pct": null
   },
   {
    "fuente_id": "bd-arapellet-saco",
@@ -891,20 +915,20 @@
    "certificacion": "ENplus A1",
    "transporte": "recogida",
    "url": "https://www.bricodepot.es/saco-pellet-a1-arapellet-15-kg-8437013019019",
-   "estado": "ok",
-   "error": "",
-   "disponible": "no",
+   "estado": "error",
+   "error": "HTTP 403",
+   "disponible": "",
    "sospechoso": "no",
-   "metodo": "json-ld+navegador",
-   "iva_incluido": "si",
-   "precio": 6.95,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 15.0,
-   "eur_t": 463.33,
-   "eur_t_sin": 382.92,
-   "eur_saco": 6.95,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
    "var_pct": null,
    "ref": 394.67,
-   "dev_pct": 17.4
+   "dev_pct": null
   },
   {
    "fuente_id": "bd-fireplus-saco",
@@ -943,20 +967,20 @@
    "certificacion": "ENplus A1",
    "transporte": "recogida",
    "url": "https://www.bricodepot.es/saco-pellet-a1-coterram-15-kg-8425402028797",
-   "estado": "ok",
-   "error": "",
-   "disponible": "no",
+   "estado": "error",
+   "error": "HTTP 403",
+   "disponible": "",
    "sospechoso": "no",
-   "metodo": "json-ld+navegador",
-   "iva_incluido": "si",
-   "precio": 6.95,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 15.0,
-   "eur_t": 463.33,
-   "eur_t_sin": 382.92,
-   "eur_saco": 6.95,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
    "var_pct": null,
    "ref": 394.67,
-   "dev_pct": 17.4
+   "dev_pct": null
   },
   {
    "fuente_id": "bauhaus-ecoloma-saco",
@@ -1611,6 +1635,27 @@
  ],
  "alertas": [
   {
+   "fecha": "2026-12-11T23:24:01",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Amazon · Saco Burpellet 15 kg» falla 2 veces seguidas",
+   "detalle": "Último error: HTTP 503. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2026-12-11T23:24:01",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Obramat · Pellet Asturias 15 kg» falla 2 veces seguidas",
+   "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2026-12-11T23:24:01",
+   "nivel": "importante",
+   "regla": "variacion_media",
+   "titulo": "Media del mercado (saco 15 kg) sube 3.1 %",
+   "detalle": "455.03 → 469.33 €/t con IVA (7 puntos)"
+  },
+  {
    "fecha": "2026-12-09T20:52:42",
    "nivel": "importante",
    "regla": "nuevo_indice_avebiom",
@@ -1868,27 +1913,6 @@
    "regla": "desviacion_avebiom",
    "titulo": "Mercado granel -26.0 % frente a AVEBIOM 3T2026",
    "detalle": "Media 278.3 €/t vs índice 376.23 €/t"
-  },
-  {
-   "fecha": "2026-11-23T18:02:25",
-   "nivel": "aviso",
-   "regla": "desviacion_avebiom",
-   "titulo": "Mercado palet +22.0 % frente a AVEBIOM 3T2026",
-   "detalle": "Media 476.82 €/t vs índice 390.75 €/t"
-  },
-  {
-   "fecha": "2026-11-23T18:02:25",
-   "nivel": "aviso",
-   "regla": "desviacion_avebiom",
-   "titulo": "Mercado saco 15 kg +17.3 % frente a AVEBIOM 3T2026",
-   "detalle": "Media 462.91 €/t vs índice 394.67 €/t"
-  },
-  {
-   "fecha": "2026-11-23T18:02:25",
-   "nivel": "aviso",
-   "regla": "variacion_punto",
-   "titulo": "Mi Pellet y Más · Palet 72 sacos Burpellet: sube 17.4 %",
-   "detalle": "417.75 € → 490.64 €  (454.3 €/t con IVA)"
   }
  ],
  "reglas": [
@@ -1941,9 +1965,9 @@
  ],
  "medias": {
   "saco": {
-   "media_con_iva": 455.03,
-   "media_sin_iva": 376.06,
-   "n": 11
+   "media_con_iva": 469.33,
+   "media_sin_iva": 387.88,
+   "n": 7
   },
   "palet": {
    "media_con_iva": 479.84,
@@ -1958,9 +1982,9 @@
  },
  "medias_ant": {
   "saco": {
-   "media_con_iva": 481.26,
-   "media_sin_iva": 397.74,
-   "n": 9
+   "media_con_iva": 455.03,
+   "media_sin_iva": 376.06,
+   "n": 11
   },
   "palet": {
    "media_con_iva": 479.84,

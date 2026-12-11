@@ -1,25 +1,25 @@
 {
  "fallos": {
-  "lm-iberpellet-saco": 17,
-  "lm-naturpellet-saco": 17,
-  "lm-bioforestal-saco": 17,
-  "lm-europellet-saco": 17,
-  "lm-kingfoc-saco": 17,
-  "lm-naturpellet-palet70": 17,
-  "bd-huellaverde-saco": 0,
-  "bd-gme-saco": 0,
-  "bd-arapellet-saco": 0,
-  "bd-fireplus-saco": 3,
-  "bd-coterram-saco": 0,
-  "bauhaus-ecoloma-saco": 17,
-  "obramat-2p-saco": 17,
-  "obramat-asturias-saco": 1,
+  "lm-iberpellet-saco": 18,
+  "lm-naturpellet-saco": 18,
+  "lm-bioforestal-saco": 18,
+  "lm-europellet-saco": 18,
+  "lm-kingfoc-saco": 18,
+  "lm-naturpellet-palet70": 18,
+  "bd-huellaverde-saco": 1,
+  "bd-gme-saco": 1,
+  "bd-arapellet-saco": 1,
+  "bd-fireplus-saco": 4,
+  "bd-coterram-saco": 1,
+  "bauhaus-ecoloma-saco": 18,
+  "obramat-2p-saco": 18,
+  "obramat-asturias-saco": 2,
   "bricoking-saco": 0,
   "alcampo-huellaverde-saco": 0,
   "alcampo-kokido-saco": 0,
-  "eci-eider-saco": 17,
-  "carrefour-palet77": 3,
-  "amazon-burpellet-saco": 1,
+  "eci-eider-saco": 18,
+  "carrefour-palet77": 4,
+  "amazon-burpellet-saco": 2,
   "tiendabiomasa-saco": 0,
   "mansele-palet77": 0,
   "chimeneando-palet70": 0,
@@ -29,11 +29,11 @@
   "caexven-saco": 0,
   "autosolar-saco": 0,
   "autosolar-palet77": 0,
-  "agrotiendas-asturias72": 13,
+  "agrotiendas-asturias72": 14,
   "ecomind-palet70": 0,
   "estufaire-granel": 0,
   "carbonverde-saco": 0,
-  "naturbero-bigbag": 17,
+  "naturbero-bigbag": 18,
   "bioforestal-palet70": 0,
   "vagalume-granel": 0
  },
@@ -102,7 +102,10 @@
   "fs:bd-fireplus-saco:2026-12-05": "2026-12-05T15:35:02",
   "fs:carrefour-palet77:2026-12-05": "2026-12-05T15:35:02",
   "vm:saco:-:455.03": "2026-12-09T20:52:42",
-  "av:https://avebiom.org/wp-content/uploads/2026/12/EXW_pellet_DIC_2026_AVEBIOM.pdf": "2026-12-09T20:52:42"
+  "av:https://avebiom.org/wp-content/uploads/2026/12/EXW_pellet_DIC_2026_AVEBIOM.pdf": "2026-12-09T20:52:42",
+  "vm:saco:+:469.33": "2026-12-11T23:24:01",
+  "fs:obramat-asturias-saco:2026-12-11": "2026-12-11T23:24:01",
+  "fs:amazon-burpellet-saco:2026-12-11": "2026-12-11T23:24:01"
  },
  "historial_alertas": [
   {
@@ -790,7 +793,28 @@
    "regla": "nuevo_indice_avebiom",
    "titulo": "AVEBIOM ha publicado un índice nuevo",
    "detalle": "https://avebiom.org/wp-content/uploads/2026/12/EXW_pellet_DIC_2026_AVEBIOM.pdf\n   Añade sus valores a data/avebiom_ipb.csv o avebiom_exw.csv"
+  },
+  {
+   "fecha": "2026-12-11T23:24:01",
+   "nivel": "importante",
+   "regla": "variacion_media",
+   "titulo": "Media del mercado (saco 15 kg) sube 3.1 %",
+   "detalle": "455.03 → 469.33 €/t con IVA (7 puntos)"
+  },
+  {
+   "fecha": "2026-12-11T23:24:01",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Obramat · Pellet Asturias 15 kg» falla 2 veces seguidas",
+   "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2026-12-11T23:24:01",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Amazon · Saco Burpellet 15 kg» falla 2 veces seguidas",
+   "detalle": "Último error: HTTP 503. Revisa la URL o configura un selector."
   }
  ],
- "ultima_ronda": "2026-12-09T20:52:42"
+ "ultima_ronda": "2026-12-11T23:24:01"
 }
