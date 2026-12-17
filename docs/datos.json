@@ -1,7 +1,7 @@
 {
  "titulo": "Monitor de precios del pellet · España",
- "ultima_ronda": "2026-12-16T02:17:20",
- "num_rondas": 20,
+ "ultima_ronda": "2026-12-17T12:58:02",
+ "num_rondas": 21,
  "ipb_vigente": {
   "trimestre": "3T2026",
   "inicio": "2026-07-01",
@@ -23,18 +23,18 @@
  },
  "kpis": {
   "saco": {
-   "valor": 479.57,
-   "n": 11,
+   "valor": 469.33,
+   "n": 7,
    "ref": 394.67,
-   "dev_pct": 21.5,
-   "var_pct": -2.9
+   "dev_pct": 18.9,
+   "var_pct": -2.1
   },
   "palet": {
-   "valor": 464.08,
-   "n": 6,
+   "valor": 479.84,
+   "n": 5,
    "ref": 390.75,
-   "dev_pct": 18.8,
-   "var_pct": -3.3
+   "dev_pct": 22.8,
+   "var_pct": 3.4
   },
   "granel": {
    "valor": 278.3,
@@ -50,9 +50,9 @@
    "prevision": false,
    "fuente": "https://avebiom.org/wp-content/uploads/2026/10/EXW_pellet_OCT_2026_AVEBIOM.pdf"
   },
-  "destino_sin_iva": 382.83,
-  "margen": 131.26,
-  "leidos": 20,
+  "destino_sin_iva": 379.07,
+  "margen": 127.5,
+  "leidos": 15,
   "total": 36
  },
  "mercado": {
@@ -176,6 +176,12 @@
     "y": 479.57,
     "n": 11,
     "ronda": "2026-12-16T02:17:20"
+   },
+   {
+    "x": "2026-12-17",
+    "y": 469.33,
+    "n": 7,
+    "ronda": "2026-12-17T12:58:02"
    }
   ],
   "palet": [
@@ -298,6 +304,12 @@
     "y": 464.08,
     "n": 6,
     "ronda": "2026-12-16T02:17:20"
+   },
+   {
+    "x": "2026-12-17",
+    "y": 479.84,
+    "n": 5,
+    "ronda": "2026-12-17T12:58:02"
    }
   ],
   "granel": [
@@ -408,6 +420,12 @@
     "y": 278.3,
     "n": 1,
     "ronda": "2026-12-16T02:17:20"
+   },
+   {
+    "x": "2026-12-17",
+    "y": 278.3,
+    "n": 1,
+    "ronda": "2026-12-17T12:58:02"
    }
   ],
   "origen": [
@@ -530,6 +548,12 @@
     "y": 383.31,
     "n": 2,
     "ronda": "2026-12-16T02:17:20"
+   },
+   {
+    "x": "2026-12-17",
+    "y": 383.31,
+    "n": 2,
+    "ronda": "2026-12-17T12:58:02"
    }
   ]
  },
@@ -937,20 +961,20 @@
    "certificacion": "ENplus A1",
    "transporte": "recogida",
    "url": "https://www.bricodepot.es/saco-de-pellet-15kg-gme-8437026615017",
-   "estado": "ok",
-   "error": "",
-   "disponible": "si",
+   "estado": "error",
+   "error": "HTTP 403",
+   "disponible": "",
    "sospechoso": "no",
-   "metodo": "json-ld+navegador",
-   "iva_incluido": "si",
-   "precio": 5.95,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 15.0,
-   "eur_t": 396.67,
-   "eur_t_sin": 327.82,
-   "eur_saco": 5.95,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
    "var_pct": null,
    "ref": 394.67,
-   "dev_pct": 0.5
+   "dev_pct": null
   },
   {
    "fuente_id": "bd-arapellet-saco",
@@ -963,20 +987,20 @@
    "certificacion": "ENplus A1",
    "transporte": "recogida",
    "url": "https://www.bricodepot.es/saco-pellet-a1-arapellet-15-kg-8437013019019",
-   "estado": "ok",
-   "error": "",
-   "disponible": "no",
+   "estado": "error",
+   "error": "HTTP 403",
+   "disponible": "",
    "sospechoso": "no",
-   "metodo": "json-ld+navegador",
-   "iva_incluido": "si",
-   "precio": 6.95,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 15.0,
-   "eur_t": 463.33,
-   "eur_t_sin": 382.92,
-   "eur_saco": 6.95,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
    "var_pct": null,
    "ref": 394.67,
-   "dev_pct": 17.4
+   "dev_pct": null
   },
   {
    "fuente_id": "bd-fireplus-saco",
@@ -989,20 +1013,20 @@
    "certificacion": "ENplus A1",
    "transporte": "recogida",
    "url": "https://www.bricodepot.es/saco-pellet-a1-fireplus-15-kg-8436572636729",
-   "estado": "ok",
-   "error": "",
-   "disponible": "no",
+   "estado": "error",
+   "error": "HTTP 403",
+   "disponible": "",
    "sospechoso": "no",
-   "metodo": "json-ld+navegador",
-   "iva_incluido": "si",
-   "precio": 6.95,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 15.0,
-   "eur_t": 463.33,
-   "eur_t_sin": 382.92,
-   "eur_saco": 6.95,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
    "var_pct": null,
    "ref": 394.67,
-   "dev_pct": 17.4
+   "dev_pct": null
   },
   {
    "fuente_id": "bd-coterram-saco",
@@ -1223,20 +1247,20 @@
    "certificacion": "ENplus A1",
    "transporte": "incluido",
    "url": "https://www.carrefour.es/pallet-77-sacos-de-pellet-carrefour-15-kg/VC4A-31800050/p",
-   "estado": "ok",
-   "error": "",
-   "disponible": "si",
+   "estado": "error",
+   "error": "no se encontró ningún precio en la página",
+   "disponible": "",
    "sospechoso": "no",
-   "metodo": "json-ld+navegador",
-   "iva_incluido": "si",
-   "precio": 445.0,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 1155.0,
-   "eur_t": 385.28,
-   "eur_t_sin": 318.41,
-   "eur_saco": 5.779,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
    "var_pct": null,
    "ref": 390.75,
-   "dev_pct": -1.4
+   "dev_pct": null
   },
   {
    "fuente_id": "amazon-burpellet-saco",
@@ -1249,20 +1273,20 @@
    "certificacion": "ENplus A1",
    "transporte": "incluido",
    "url": "https://www.amazon.es/Burpellet-Saco-Pellets-15-kg/dp/B00QFNXUIK",
-   "estado": "ok",
-   "error": "",
+   "estado": "error",
+   "error": "HTTP 503",
    "disponible": "",
    "sospechoso": "no",
-   "metodo": "texto",
-   "iva_incluido": "si",
-   "precio": 10.0,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 15.0,
-   "eur_t": 666.67,
-   "eur_t_sin": 550.96,
-   "eur_saco": 10.0,
-   "var_pct": 0.0,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
+   "var_pct": null,
    "ref": 394.67,
-   "dev_pct": 68.9
+   "dev_pct": null
   },
   {
    "fuente_id": "tiendabiomasa-saco",
@@ -1683,6 +1707,13 @@
  ],
  "alertas": [
   {
+   "fecha": "2026-12-17T12:58:02",
+   "nivel": "importante",
+   "regla": "variacion_media",
+   "titulo": "Media del mercado (palet) sube 3.4 %",
+   "detalle": "464.08 → 479.84 €/t con IVA (5 puntos)"
+  },
+  {
    "fecha": "2026-12-16T02:17:20",
    "nivel": "importante",
    "regla": "variacion_media",
@@ -1954,13 +1985,6 @@
    "regla": "fallo_scraper",
    "titulo": "El lector de «Brico Depôt · Saco A1+ Coterram 15 kg» falla 2 veces seguidas",
    "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
-  },
-  {
-   "fecha": "2026-11-29T15:30:36",
-   "nivel": "aviso",
-   "regla": "fallo_scraper",
-   "titulo": "El lector de «Brico Depôt · Saco A1+ Fireplus 15 kg» falla 2 veces seguidas",
-   "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
   }
  ],
  "reglas": [
@@ -2013,14 +2037,14 @@
  ],
  "medias": {
   "saco": {
-   "media_con_iva": 479.57,
-   "media_sin_iva": 396.34,
-   "n": 11
+   "media_con_iva": 469.33,
+   "media_sin_iva": 387.88,
+   "n": 7
   },
   "palet": {
-   "media_con_iva": 464.08,
-   "media_sin_iva": 383.54,
-   "n": 6
+   "media_con_iva": 479.84,
+   "media_sin_iva": 396.56,
+   "n": 5
   },
   "granel": {
    "media_con_iva": 278.3,
@@ -2030,14 +2054,14 @@
  },
  "medias_ant": {
   "saco": {
-   "media_con_iva": 494.0,
-   "media_sin_iva": 408.26,
-   "n": 8
+   "media_con_iva": 479.57,
+   "media_sin_iva": 396.34,
+   "n": 11
   },
   "palet": {
-   "media_con_iva": 479.84,
-   "media_sin_iva": 396.56,
-   "n": 5
+   "media_con_iva": 464.08,
+   "media_sin_iva": 383.54,
+   "n": 6
   },
   "granel": {
    "media_con_iva": 278.3,

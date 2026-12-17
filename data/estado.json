@@ -1,25 +1,25 @@
 {
  "fallos": {
-  "lm-iberpellet-saco": 20,
-  "lm-naturpellet-saco": 20,
-  "lm-bioforestal-saco": 20,
-  "lm-europellet-saco": 20,
-  "lm-kingfoc-saco": 20,
-  "lm-naturpellet-palet70": 20,
-  "bd-huellaverde-saco": 3,
-  "bd-gme-saco": 0,
-  "bd-arapellet-saco": 0,
-  "bd-fireplus-saco": 0,
-  "bd-coterram-saco": 3,
-  "bauhaus-ecoloma-saco": 20,
-  "obramat-2p-saco": 20,
-  "obramat-asturias-saco": 4,
+  "lm-iberpellet-saco": 21,
+  "lm-naturpellet-saco": 21,
+  "lm-bioforestal-saco": 21,
+  "lm-europellet-saco": 21,
+  "lm-kingfoc-saco": 21,
+  "lm-naturpellet-palet70": 21,
+  "bd-huellaverde-saco": 4,
+  "bd-gme-saco": 1,
+  "bd-arapellet-saco": 1,
+  "bd-fireplus-saco": 1,
+  "bd-coterram-saco": 4,
+  "bauhaus-ecoloma-saco": 21,
+  "obramat-2p-saco": 21,
+  "obramat-asturias-saco": 5,
   "bricoking-saco": 0,
   "alcampo-huellaverde-saco": 0,
   "alcampo-kokido-saco": 0,
-  "eci-eider-saco": 20,
-  "carrefour-palet77": 0,
-  "amazon-burpellet-saco": 0,
+  "eci-eider-saco": 21,
+  "carrefour-palet77": 1,
+  "amazon-burpellet-saco": 1,
   "tiendabiomasa-saco": 0,
   "mansele-palet77": 0,
   "chimeneando-palet70": 0,
@@ -29,11 +29,11 @@
   "caexven-saco": 0,
   "autosolar-saco": 0,
   "autosolar-palet77": 0,
-  "agrotiendas-asturias72": 16,
+  "agrotiendas-asturias72": 17,
   "ecomind-palet70": 0,
   "estufaire-granel": 0,
   "carbonverde-saco": 0,
-  "naturbero-bigbag": 20,
+  "naturbero-bigbag": 21,
   "bioforestal-palet70": 0,
   "vagalume-granel": 0
  },
@@ -53,11 +53,6 @@
   "po:estufaire-granel:230.0": "2026-12-13T21:28:29",
   "po:carbonverde-saco:5.0": "2026-12-13T21:28:29",
   "vm:saco:-:462.86": "2026-11-27T16:37:18",
-  "fs:bd-huellaverde-saco:2026-11-07": "2026-11-07T12:57:17",
-  "fs:bd-gme-saco:2026-11-07": "2026-11-07T12:57:17",
-  "fs:bd-arapellet-saco:2026-11-07": "2026-11-07T12:57:17",
-  "fs:bd-fireplus-saco:2026-11-07": "2026-11-07T12:57:17",
-  "fs:bd-coterram-saco:2026-11-07": "2026-11-07T12:57:17",
   "fs:amazon-burpellet-saco:2026-11-09": "2026-11-09T16:13:37",
   "vm:saco:+:488.33": "2026-11-15T13:54:28",
   "fs:bd-arapellet-saco:2026-11-15": "2026-11-15T13:54:28",
@@ -94,7 +89,8 @@
   "fs:bd-huellaverde-saco:2026-12-13": "2026-12-13T21:28:29",
   "fs:bd-gme-saco:2026-12-13": "2026-12-13T21:28:29",
   "fs:bd-arapellet-saco:2026-12-13": "2026-12-13T21:28:29",
-  "fs:bd-coterram-saco:2026-12-13": "2026-12-13T21:28:29"
+  "fs:bd-coterram-saco:2026-12-13": "2026-12-13T21:28:29",
+  "vm:palet:+:479.84": "2026-12-17T12:58:02"
  },
  "historial_alertas": [
   {
@@ -887,7 +883,14 @@
    "regla": "variacion_media",
    "titulo": "Media del mercado (palet) baja 3.3 %",
    "detalle": "479.84 → 464.08 €/t con IVA (6 puntos)"
+  },
+  {
+   "fecha": "2026-12-17T12:58:02",
+   "nivel": "importante",
+   "regla": "variacion_media",
+   "titulo": "Media del mercado (palet) sube 3.4 %",
+   "detalle": "464.08 → 479.84 €/t con IVA (5 puntos)"
   }
  ],
- "ultima_ronda": "2026-12-16T02:17:20"
+ "ultima_ronda": "2026-12-17T12:58:02"
 }
