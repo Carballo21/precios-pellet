@@ -1,7 +1,7 @@
 {
  "titulo": "Monitor de precios del pellet · España",
- "ultima_ronda": "2026-12-17T12:58:02",
- "num_rondas": 21,
+ "ultima_ronda": "2026-12-19T11:59:39",
+ "num_rondas": 22,
  "ipb_vigente": {
   "trimestre": "3T2026",
   "inicio": "2026-07-01",
@@ -23,26 +23,20 @@
  },
  "kpis": {
   "saco": {
-   "valor": 469.33,
-   "n": 7,
+   "valor": 536.55,
+   "n": 6,
    "ref": 394.67,
-   "dev_pct": 18.9,
-   "var_pct": -2.1
+   "dev_pct": 35.9,
+   "var_pct": 14.3
   },
   "palet": {
-   "valor": 479.84,
-   "n": 5,
+   "valor": 482.45,
+   "n": 4,
    "ref": 390.75,
-   "dev_pct": 22.8,
-   "var_pct": 3.4
+   "dev_pct": 23.5,
+   "var_pct": 0.5
   },
-  "granel": {
-   "valor": 278.3,
-   "n": 1,
-   "ref": 376.23,
-   "dev_pct": -26.0,
-   "var_pct": 0.0
-  },
+  "granel": null,
   "exw": {
    "mes": "2026-09",
    "indice_pct": 143.5,
@@ -50,9 +44,9 @@
    "prevision": false,
    "fuente": "https://avebiom.org/wp-content/uploads/2026/10/EXW_pellet_OCT_2026_AVEBIOM.pdf"
   },
-  "destino_sin_iva": 379.07,
-  "margen": 127.5,
-  "leidos": 15,
+  "destino_sin_iva": 425.55,
+  "margen": 173.98,
+  "leidos": 12,
   "total": 36
  },
  "mercado": {
@@ -182,6 +176,12 @@
     "y": 469.33,
     "n": 7,
     "ronda": "2026-12-17T12:58:02"
+   },
+   {
+    "x": "2026-12-19",
+    "y": 536.55,
+    "n": 6,
+    "ronda": "2026-12-19T11:59:39"
    }
   ],
   "palet": [
@@ -310,6 +310,12 @@
     "y": 479.84,
     "n": 5,
     "ronda": "2026-12-17T12:58:02"
+   },
+   {
+    "x": "2026-12-19",
+    "y": 482.45,
+    "n": 4,
+    "ronda": "2026-12-19T11:59:39"
    }
   ],
   "granel": [
@@ -554,6 +560,12 @@
     "y": 383.31,
     "n": 2,
     "ronda": "2026-12-17T12:58:02"
+   },
+   {
+    "x": "2026-12-19",
+    "y": 383.31,
+    "n": 2,
+    "ronda": "2026-12-19T11:59:39"
    }
   ]
  },
@@ -1143,20 +1155,20 @@
    "certificacion": "ENplus A1",
    "transporte": "recogida",
    "url": "https://www.bricoking.es/electricidad/calefaccion/calefaccion-pellets/saco-pellet-15kg-enplus-a1",
-   "estado": "ok",
-   "error": "",
+   "estado": "error",
+   "error": "ConnectTimeout",
    "disponible": "",
    "sospechoso": "no",
-   "metodo": "texto",
-   "iva_incluido": "si",
-   "precio": 5.99,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 15.0,
-   "eur_t": 399.33,
-   "eur_t_sin": 330.03,
-   "eur_saco": 5.99,
-   "var_pct": 0.0,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
+   "var_pct": null,
    "ref": 394.67,
-   "dev_pct": 1.2
+   "dev_pct": null
   },
   {
    "fuente_id": "alcampo-huellaverde-saco",
@@ -1273,20 +1285,20 @@
    "certificacion": "ENplus A1",
    "transporte": "incluido",
    "url": "https://www.amazon.es/Burpellet-Saco-Pellets-15-kg/dp/B00QFNXUIK",
-   "estado": "error",
-   "error": "HTTP 503",
+   "estado": "ok",
+   "error": "",
    "disponible": "",
    "sospechoso": "no",
-   "metodo": "",
-   "iva_incluido": "",
-   "precio": null,
+   "metodo": "texto",
+   "iva_incluido": "si",
+   "precio": 10.0,
    "kg": 15.0,
-   "eur_t": null,
-   "eur_t_sin": null,
-   "eur_saco": null,
+   "eur_t": 666.67,
+   "eur_t_sin": 550.96,
+   "eur_saco": 10.0,
    "var_pct": null,
    "ref": 394.67,
-   "dev_pct": null
+   "dev_pct": 68.9
   },
   {
    "fuente_id": "tiendabiomasa-saco",
@@ -1429,20 +1441,20 @@
    "certificacion": "ENplus A1",
    "transporte": "desconocido",
    "url": "https://mipelletymas.com/producto/burpellet-72-sacos/",
-   "estado": "ok",
-   "error": "",
-   "disponible": "si",
+   "estado": "error",
+   "error": "HTTP 403",
+   "disponible": "",
    "sospechoso": "no",
-   "metodo": "json-ld",
-   "iva_incluido": "si",
-   "precio": 506.94,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 1080.0,
-   "eur_t": 469.39,
-   "eur_t_sin": 387.92,
-   "eur_saco": 7.041,
-   "var_pct": 0.0,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
+   "var_pct": null,
    "ref": 390.75,
-   "dev_pct": 20.1
+   "dev_pct": null
   },
   {
    "fuente_id": "caexven-saco",
@@ -1585,20 +1597,20 @@
    "certificacion": "ENplus A1",
    "transporte": "incluido",
    "url": "https://estufaire.cat/es/biomasa/122-pellet-a-granel.html",
-   "estado": "ok",
-   "error": "",
+   "estado": "error",
+   "error": "HTTP 403",
    "disponible": "",
    "sospechoso": "no",
-   "metodo": "texto",
-   "iva_incluido": "no",
-   "precio": 230.0,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 1000.0,
-   "eur_t": 278.3,
-   "eur_t_sin": 230.0,
-   "eur_saco": 4.175,
-   "var_pct": 0.0,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
+   "var_pct": null,
    "ref": 376.23,
-   "dev_pct": -26.0
+   "dev_pct": null
   },
   {
    "fuente_id": "carbonverde-saco",
@@ -1611,20 +1623,20 @@
    "certificacion": "ENplus A1",
    "transporte": "aparte",
    "url": "https://carbonverde.es/pellets-a-domicilio/",
-   "estado": "ok",
-   "error": "",
+   "estado": "error",
+   "error": "HTTP 403",
    "disponible": "",
    "sospechoso": "no",
-   "metodo": "regex",
-   "iva_incluido": "si",
-   "precio": 5.0,
+   "metodo": "",
+   "iva_incluido": "",
+   "precio": null,
    "kg": 15.0,
-   "eur_t": 333.33,
-   "eur_t_sin": 275.48,
-   "eur_saco": 5.0,
-   "var_pct": 0.0,
+   "eur_t": null,
+   "eur_t_sin": null,
+   "eur_saco": null,
+   "var_pct": null,
    "ref": 394.67,
-   "dev_pct": -15.5
+   "dev_pct": null
   },
   {
    "fuente_id": "naturbero-bigbag",
@@ -1706,6 +1718,69 @@
   }
  ],
  "alertas": [
+  {
+   "fecha": "2026-12-19T11:59:39",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Carrefour · Palet 77 sacos Carrefour» falla 2 veces seguidas",
+   "detalle": "Último error: no se encontró ningún precio en la página. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2026-12-19T11:59:39",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Brico Depôt · Saco A1+ Fireplus 15 kg» falla 2 veces seguidas",
+   "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2026-12-19T11:59:39",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Brico Depôt · Saco A1+ Arapellet 15 kg» falla 2 veces seguidas",
+   "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2026-12-19T11:59:39",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Brico Depôt · Saco GME 15 kg» falla 2 veces seguidas",
+   "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2026-12-19T11:59:39",
+   "nivel": "aviso",
+   "regla": "margen_origen_destino",
+   "titulo": "Diferencial destino − origen: 174 €/t",
+   "detalle": "Media destino sin IVA 425.55 €/t · EXW AVEBIOM 2026-09 ≈ 251.57 €/t"
+  },
+  {
+   "fecha": "2026-12-19T11:59:39",
+   "nivel": "info",
+   "regla": "precio_objetivo",
+   "titulo": "Precio objetivo: Chimeneando · Palet 70 sacos ENplus A1 a 350.48 €/t",
+   "detalle": "https://www.chimeneando.com/biomasa/329-pellets-calidad-a1-palets-con-sacos-pellet-15kg.html"
+  },
+  {
+   "fecha": "2026-12-19T11:59:39",
+   "nivel": "aviso",
+   "regla": "desviacion_avebiom",
+   "titulo": "Mercado palet +23.5 % frente a AVEBIOM 3T2026",
+   "detalle": "Media 482.45 €/t vs índice 390.75 €/t"
+  },
+  {
+   "fecha": "2026-12-19T11:59:39",
+   "nivel": "aviso",
+   "regla": "desviacion_avebiom",
+   "titulo": "Mercado saco 15 kg +35.9 % frente a AVEBIOM 3T2026",
+   "detalle": "Media 536.55 €/t vs índice 394.67 €/t"
+  },
+  {
+   "fecha": "2026-12-19T11:59:39",
+   "nivel": "importante",
+   "regla": "variacion_media",
+   "titulo": "Media del mercado (saco 15 kg) sube 14.3 %",
+   "detalle": "469.33 → 536.55 €/t con IVA (6 puntos)"
+  },
   {
    "fecha": "2026-12-17T12:58:02",
    "nivel": "importante",
@@ -1922,69 +1997,6 @@
    "regla": "desviacion_avebiom",
    "titulo": "Mercado saco 15 kg +26.3 % frente a AVEBIOM 3T2026",
    "detalle": "Media 498.37 €/t vs índice 394.67 €/t"
-  },
-  {
-   "fecha": "2026-12-04T06:42:48",
-   "nivel": "importante",
-   "regla": "variacion_media",
-   "titulo": "Media del mercado (palet) sube 6.7 %",
-   "detalle": "464.08 → 495.19 €/t con IVA (4 puntos)"
-  },
-  {
-   "fecha": "2026-12-04T06:42:48",
-   "nivel": "importante",
-   "regla": "variacion_media",
-   "titulo": "Media del mercado (saco 15 kg) sube 7.2 %",
-   "detalle": "464.96 → 498.37 €/t con IVA (9 puntos)"
-  },
-  {
-   "fecha": "2026-12-04T06:42:48",
-   "nivel": "aviso",
-   "regla": "variacion_punto",
-   "titulo": "Alcampo · Saco Kokido 15 kg: sube 6.6 %",
-   "detalle": "6.24 € → 6.65 €  (443.33 €/t con IVA)"
-  },
-  {
-   "fecha": "2026-12-02T02:18:19",
-   "nivel": "info",
-   "regla": "precio_objetivo",
-   "titulo": "Precio objetivo: Carbón Verde · Saco 15 kg a 5.00 €/saco",
-   "detalle": "https://carbonverde.es/pellets-a-domicilio/"
-  },
-  {
-   "fecha": "2026-12-02T02:18:19",
-   "nivel": "info",
-   "regla": "precio_objetivo",
-   "titulo": "Precio objetivo: Estufaire / SBI · Pellet a granel (por tonelada) a 278.3 €/t",
-   "detalle": "https://estufaire.cat/es/biomasa/122-pellet-a-granel.html"
-  },
-  {
-   "fecha": "2026-12-02T02:18:19",
-   "nivel": "aviso",
-   "regla": "desviacion_avebiom",
-   "titulo": "Mercado granel -26.0 % frente a AVEBIOM 3T2026",
-   "detalle": "Media 278.3 €/t vs índice 376.23 €/t"
-  },
-  {
-   "fecha": "2026-12-02T02:18:19",
-   "nivel": "importante",
-   "regla": "variacion_media",
-   "titulo": "Media del mercado (palet) baja 3.8 %",
-   "detalle": "482.45 → 464.08 €/t con IVA (6 puntos)"
-  },
-  {
-   "fecha": "2026-12-02T02:18:19",
-   "nivel": "importante",
-   "regla": "variacion_media",
-   "titulo": "Media del mercado (saco 15 kg) baja 8.9 %",
-   "detalle": "510.48 → 464.96 €/t con IVA (9 puntos)"
-  },
-  {
-   "fecha": "2026-11-29T15:30:36",
-   "nivel": "aviso",
-   "regla": "fallo_scraper",
-   "titulo": "El lector de «Brico Depôt · Saco A1+ Coterram 15 kg» falla 2 veces seguidas",
-   "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
   }
  ],
  "reglas": [
@@ -2037,6 +2049,18 @@
  ],
  "medias": {
   "saco": {
+   "media_con_iva": 536.55,
+   "media_sin_iva": 443.44,
+   "n": 6
+  },
+  "palet": {
+   "media_con_iva": 482.45,
+   "media_sin_iva": 398.72,
+   "n": 4
+  }
+ },
+ "medias_ant": {
+  "saco": {
    "media_con_iva": 469.33,
    "media_sin_iva": 387.88,
    "n": 7
@@ -2045,23 +2069,6 @@
    "media_con_iva": 479.84,
    "media_sin_iva": 396.56,
    "n": 5
-  },
-  "granel": {
-   "media_con_iva": 278.3,
-   "media_sin_iva": 230.0,
-   "n": 1
-  }
- },
- "medias_ant": {
-  "saco": {
-   "media_con_iva": 479.57,
-   "media_sin_iva": 396.34,
-   "n": 11
-  },
-  "palet": {
-   "media_con_iva": 464.08,
-   "media_sin_iva": 383.54,
-   "n": 6
   },
   "granel": {
    "media_con_iva": 278.3,
