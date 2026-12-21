@@ -1,39 +1,39 @@
 {
  "fallos": {
-  "lm-iberpellet-saco": 22,
-  "lm-naturpellet-saco": 22,
-  "lm-bioforestal-saco": 22,
-  "lm-europellet-saco": 22,
-  "lm-kingfoc-saco": 22,
-  "lm-naturpellet-palet70": 22,
-  "bd-huellaverde-saco": 5,
-  "bd-gme-saco": 2,
-  "bd-arapellet-saco": 2,
-  "bd-fireplus-saco": 2,
-  "bd-coterram-saco": 5,
-  "bauhaus-ecoloma-saco": 22,
-  "obramat-2p-saco": 22,
-  "obramat-asturias-saco": 6,
-  "bricoking-saco": 1,
+  "lm-iberpellet-saco": 23,
+  "lm-naturpellet-saco": 23,
+  "lm-bioforestal-saco": 23,
+  "lm-europellet-saco": 23,
+  "lm-kingfoc-saco": 23,
+  "lm-naturpellet-palet70": 23,
+  "bd-huellaverde-saco": 0,
+  "bd-gme-saco": 3,
+  "bd-arapellet-saco": 3,
+  "bd-fireplus-saco": 0,
+  "bd-coterram-saco": 6,
+  "bauhaus-ecoloma-saco": 23,
+  "obramat-2p-saco": 23,
+  "obramat-asturias-saco": 7,
+  "bricoking-saco": 0,
   "alcampo-huellaverde-saco": 0,
   "alcampo-kokido-saco": 0,
-  "eci-eider-saco": 22,
-  "carrefour-palet77": 2,
+  "eci-eider-saco": 23,
+  "carrefour-palet77": 0,
   "amazon-burpellet-saco": 0,
   "tiendabiomasa-saco": 0,
   "mansele-palet77": 0,
   "chimeneando-palet70": 0,
   "manacalor-pelletspor-saco": 0,
   "manacalor-palet65": 0,
-  "mipelletymas-burpellet72": 1,
+  "mipelletymas-burpellet72": 0,
   "caexven-saco": 0,
   "autosolar-saco": 0,
   "autosolar-palet77": 0,
-  "agrotiendas-asturias72": 18,
+  "agrotiendas-asturias72": 19,
   "ecomind-palet70": 0,
-  "estufaire-granel": 1,
-  "carbonverde-saco": 1,
-  "naturbero-bigbag": 22,
+  "estufaire-granel": 0,
+  "carbonverde-saco": 0,
+  "naturbero-bigbag": 23,
   "bioforestal-palet70": 0,
   "vagalume-granel": 0
  },
@@ -48,12 +48,11 @@
  "alertas_enviadas": {
   "da:saco:3T2026:+": "2026-12-19T11:59:39",
   "da:palet:3T2026:+": "2026-12-19T11:59:39",
-  "da:granel:3T2026:-": "2026-12-13T21:28:29",
+  "da:granel:3T2026:-": "2026-12-21T15:08:51",
   "po:chimeneando-palet70:368.0": "2026-12-19T11:59:39",
-  "po:estufaire-granel:230.0": "2026-12-13T21:28:29",
-  "po:carbonverde-saco:5.0": "2026-12-13T21:28:29",
+  "po:estufaire-granel:230.0": "2026-12-21T15:08:51",
+  "po:carbonverde-saco:5.0": "2026-12-21T15:08:51",
   "vm:saco:-:462.86": "2026-11-27T16:37:18",
-  "fs:amazon-burpellet-saco:2026-11-09": "2026-11-09T16:13:37",
   "vm:saco:+:488.33": "2026-11-15T13:54:28",
   "fs:bd-arapellet-saco:2026-11-15": "2026-11-15T13:54:28",
   "fs:agrotiendas-asturias72:2026-11-15": "2026-11-15T13:54:28",
@@ -96,7 +95,10 @@
   "fs:bd-gme-saco:2026-12-19": "2026-12-19T11:59:39",
   "fs:bd-arapellet-saco:2026-12-19": "2026-12-19T11:59:39",
   "fs:bd-fireplus-saco:2026-12-19": "2026-12-19T11:59:39",
-  "fs:carrefour-palet77:2026-12-19": "2026-12-19T11:59:39"
+  "fs:carrefour-palet77:2026-12-19": "2026-12-19T11:59:39",
+  "vp:manacalor-palet65:-:377.0": "2026-12-21T15:08:51",
+  "vm:saco:-:480.53": "2026-12-21T15:08:51",
+  "vm:palet:-:458.78": "2026-12-21T15:08:51"
  },
  "historial_alertas": [
   {
@@ -959,7 +961,49 @@
    "regla": "fallo_scraper",
    "titulo": "El lector de «Carrefour · Palet 77 sacos Carrefour» falla 2 veces seguidas",
    "detalle": "Último error: no se encontró ningún precio en la página. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2026-12-21T15:08:51",
+   "nivel": "aviso",
+   "regla": "variacion_punto",
+   "titulo": "Manacalor · Palet 65 sacos Pelletspor: baja 7.6 %",
+   "detalle": "408.00 € → 377.00 €  (386.67 €/t con IVA)"
+  },
+  {
+   "fecha": "2026-12-21T15:08:51",
+   "nivel": "importante",
+   "regla": "variacion_media",
+   "titulo": "Media del mercado (saco 15 kg) baja 10.4 %",
+   "detalle": "536.55 → 480.53 €/t con IVA (10 puntos)"
+  },
+  {
+   "fecha": "2026-12-21T15:08:51",
+   "nivel": "importante",
+   "regla": "variacion_media",
+   "titulo": "Media del mercado (palet) baja 4.9 %",
+   "detalle": "482.45 → 458.78 €/t con IVA (6 puntos)"
+  },
+  {
+   "fecha": "2026-12-21T15:08:51",
+   "nivel": "aviso",
+   "regla": "desviacion_avebiom",
+   "titulo": "Mercado granel -26.0 % frente a AVEBIOM 3T2026",
+   "detalle": "Media 278.3 €/t vs índice 376.23 €/t"
+  },
+  {
+   "fecha": "2026-12-21T15:08:51",
+   "nivel": "info",
+   "regla": "precio_objetivo",
+   "titulo": "Precio objetivo: Estufaire / SBI · Pellet a granel (por tonelada) a 278.3 €/t",
+   "detalle": "https://estufaire.cat/es/biomasa/122-pellet-a-granel.html"
+  },
+  {
+   "fecha": "2026-12-21T15:08:51",
+   "nivel": "info",
+   "regla": "precio_objetivo",
+   "titulo": "Precio objetivo: Carbón Verde · Saco 15 kg a 5.00 €/saco",
+   "detalle": "https://carbonverde.es/pellets-a-domicilio/"
   }
  ],
- "ultima_ronda": "2026-12-19T11:59:39"
+ "ultima_ronda": "2026-12-21T15:08:51"
 }
