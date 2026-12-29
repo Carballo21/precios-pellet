@@ -1,25 +1,25 @@
 {
  "fallos": {
-  "lm-iberpellet-saco": 26,
-  "lm-naturpellet-saco": 26,
-  "lm-bioforestal-saco": 26,
-  "lm-europellet-saco": 26,
-  "lm-kingfoc-saco": 26,
-  "lm-naturpellet-palet70": 26,
-  "bd-huellaverde-saco": 2,
-  "bd-gme-saco": 2,
-  "bd-arapellet-saco": 2,
-  "bd-fireplus-saco": 3,
-  "bd-coterram-saco": 1,
-  "bauhaus-ecoloma-saco": 26,
-  "obramat-2p-saco": 26,
-  "obramat-asturias-saco": 10,
+  "lm-iberpellet-saco": 27,
+  "lm-naturpellet-saco": 27,
+  "lm-bioforestal-saco": 27,
+  "lm-europellet-saco": 27,
+  "lm-kingfoc-saco": 27,
+  "lm-naturpellet-palet70": 27,
+  "bd-huellaverde-saco": 3,
+  "bd-gme-saco": 3,
+  "bd-arapellet-saco": 0,
+  "bd-fireplus-saco": 4,
+  "bd-coterram-saco": 0,
+  "bauhaus-ecoloma-saco": 27,
+  "obramat-2p-saco": 27,
+  "obramat-asturias-saco": 11,
   "bricoking-saco": 0,
   "alcampo-huellaverde-saco": 0,
   "alcampo-kokido-saco": 0,
-  "eci-eider-saco": 26,
-  "carrefour-palet77": 3,
-  "amazon-burpellet-saco": 0,
+  "eci-eider-saco": 27,
+  "carrefour-palet77": 4,
+  "amazon-burpellet-saco": 1,
   "tiendabiomasa-saco": 0,
   "mansele-palet77": 0,
   "chimeneando-palet70": 0,
@@ -29,11 +29,11 @@
   "caexven-saco": 0,
   "autosolar-saco": 0,
   "autosolar-palet77": 0,
-  "agrotiendas-asturias72": 22,
+  "agrotiendas-asturias72": 23,
   "ecomind-palet70": 0,
   "estufaire-granel": 0,
   "carbonverde-saco": 0,
-  "naturbero-bigbag": 26,
+  "naturbero-bigbag": 27,
   "bioforestal-palet70": 0,
   "vagalume-granel": 0
  },
@@ -46,14 +46,13 @@
   "https://avebiom.org/wp-content/uploads/2026/12/EXW_pellet_DIC_2026_AVEBIOM.pdf"
  ],
  "alertas_enviadas": {
-  "da:saco:3T2026:+": "2026-12-23T13:43:20",
-  "da:palet:3T2026:+": "2026-12-23T13:43:20",
+  "da:saco:3T2026:+": "2026-12-29T14:58:06",
+  "da:palet:3T2026:+": "2026-12-29T14:58:06",
   "da:granel:3T2026:-": "2026-12-27T13:10:34",
-  "po:chimeneando-palet70:368.0": "2026-12-23T13:43:20",
+  "po:chimeneando-palet70:368.0": "2026-12-29T14:58:06",
   "po:estufaire-granel:230.0": "2026-12-27T13:10:34",
   "po:carbonverde-saco:5.0": "2026-12-27T13:10:34",
   "vm:saco:-:462.86": "2026-11-27T16:37:18",
-  "vm:saco:-:462.91": "2026-11-17T15:57:38",
   "vm:saco:+:530.0": "2026-11-19T15:43:50",
   "vm:palet:+:503.78": "2026-11-19T15:43:50",
   "mo:2026-09:179": "2026-11-19T15:43:50",
@@ -104,7 +103,8 @@
   "vm:palet:-:473.48": "2026-12-27T13:10:34",
   "fs:bd-huellaverde-saco:2026-12-27": "2026-12-27T13:10:34",
   "fs:bd-gme-saco:2026-12-27": "2026-12-27T13:10:34",
-  "fs:bd-arapellet-saco:2026-12-27": "2026-12-27T13:10:34"
+  "fs:bd-arapellet-saco:2026-12-27": "2026-12-27T13:10:34",
+  "vm:saco:-:467.26": "2026-12-29T14:58:06"
  },
  "historial_alertas": [
   {
@@ -1114,7 +1114,35 @@
    "regla": "fallo_scraper",
    "titulo": "El lector de «Brico Depôt · Saco A1+ Arapellet 15 kg» falla 2 veces seguidas",
    "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2026-12-29T14:58:06",
+   "nivel": "importante",
+   "regla": "variacion_media",
+   "titulo": "Media del mercado (saco 15 kg) baja 5.3 %",
+   "detalle": "493.17 → 467.26 €/t con IVA (9 puntos)"
+  },
+  {
+   "fecha": "2026-12-29T14:58:06",
+   "nivel": "aviso",
+   "regla": "desviacion_avebiom",
+   "titulo": "Mercado saco 15 kg +18.4 % frente a AVEBIOM 3T2026",
+   "detalle": "Media 467.26 €/t vs índice 394.67 €/t"
+  },
+  {
+   "fecha": "2026-12-29T14:58:06",
+   "nivel": "aviso",
+   "regla": "desviacion_avebiom",
+   "titulo": "Mercado palet +21.2 % frente a AVEBIOM 3T2026",
+   "detalle": "Media 473.48 €/t vs índice 390.75 €/t"
+  },
+  {
+   "fecha": "2026-12-29T14:58:06",
+   "nivel": "info",
+   "regla": "precio_objetivo",
+   "titulo": "Precio objetivo: Chimeneando · Palet 70 sacos ENplus A1 a 350.48 €/t",
+   "detalle": "https://www.chimeneando.com/biomasa/329-pellets-calidad-a1-palets-con-sacos-pellet-15kg.html"
   }
  ],
- "ultima_ronda": "2026-12-27T13:10:34"
+ "ultima_ronda": "2026-12-29T14:58:06"
 }
