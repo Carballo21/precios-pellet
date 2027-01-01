@@ -1,7 +1,7 @@
 {
  "titulo": "Monitor de precios del pellet · España",
- "ultima_ronda": "2026-12-31T14:28:32",
- "num_rondas": 28,
+ "ultima_ronda": "2027-01-01T14:55:01",
+ "num_rondas": 29,
  "ipb_vigente": {
   "trimestre": "3T2026",
   "inicio": "2026-07-01",
@@ -27,7 +27,7 @@
    "n": 7,
    "ref": 394.67,
    "dev_pct": 18.7,
-   "var_pct": 0.2
+   "var_pct": 0.0
   },
   "palet": {
    "valor": 473.48,
@@ -224,6 +224,12 @@
     "y": 468.38,
     "n": 7,
     "ronda": "2026-12-31T14:28:32"
+   },
+   {
+    "x": "2027-01-01",
+    "y": 468.38,
+    "n": 7,
+    "ronda": "2027-01-01T14:55:01"
    }
   ],
   "palet": [
@@ -394,6 +400,12 @@
     "y": 473.48,
     "n": 5,
     "ronda": "2026-12-31T14:28:32"
+   },
+   {
+    "x": "2027-01-01",
+    "y": 473.48,
+    "n": 5,
+    "ronda": "2027-01-01T14:55:01"
    }
   ],
   "granel": [
@@ -546,6 +558,12 @@
     "y": 278.3,
     "n": 1,
     "ronda": "2026-12-31T14:28:32"
+   },
+   {
+    "x": "2027-01-01",
+    "y": 278.3,
+    "n": 1,
+    "ronda": "2027-01-01T14:55:01"
    }
   ],
   "origen": [
@@ -716,6 +734,12 @@
     "y": 383.31,
     "n": 2,
     "ronda": "2026-12-31T14:28:32"
+   },
+   {
+    "x": "2027-01-01",
+    "y": 383.31,
+    "n": 2,
+    "ronda": "2027-01-01T14:55:01"
    }
   ]
  },
@@ -1869,6 +1893,20 @@
  ],
  "alertas": [
   {
+   "fecha": "2027-01-01T14:55:01",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Brico Depôt · Saco A1+ Coterram 15 kg» falla 2 veces seguidas",
+   "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
+  },
+  {
+   "fecha": "2027-01-01T14:55:01",
+   "nivel": "aviso",
+   "regla": "fallo_scraper",
+   "titulo": "El lector de «Brico Depôt · Saco A1+ Arapellet 15 kg» falla 2 veces seguidas",
+   "detalle": "Último error: HTTP 403. Revisa la URL o configura un selector."
+  },
+  {
    "fecha": "2026-12-31T14:28:32",
    "nivel": "aviso",
    "regla": "fallo_scraper",
@@ -2133,20 +2171,6 @@
    "regla": "variacion_media",
    "titulo": "Media del mercado (saco 15 kg) sube 14.3 %",
    "detalle": "469.33 → 536.55 €/t con IVA (6 puntos)"
-  },
-  {
-   "fecha": "2026-12-17T12:58:02",
-   "nivel": "importante",
-   "regla": "variacion_media",
-   "titulo": "Media del mercado (palet) sube 3.4 %",
-   "detalle": "464.08 → 479.84 €/t con IVA (5 puntos)"
-  },
-  {
-   "fecha": "2026-12-16T02:17:20",
-   "nivel": "importante",
-   "regla": "variacion_media",
-   "titulo": "Media del mercado (palet) baja 3.3 %",
-   "detalle": "479.84 → 464.08 €/t con IVA (6 puntos)"
   }
  ],
  "reglas": [
@@ -2216,9 +2240,9 @@
  },
  "medias_ant": {
   "saco": {
-   "media_con_iva": 467.26,
-   "media_sin_iva": 386.17,
-   "n": 9
+   "media_con_iva": 468.38,
+   "media_sin_iva": 387.09,
+   "n": 7
   },
   "palet": {
    "media_con_iva": 473.48,
